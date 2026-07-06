@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GL人材とは｜株式会社かがし屋 — お客様と課題を解決する提案型営業</title>
+<meta name="description" content="かがし屋のGL人材とは、お客様と一緒に課題を整理し、解決策を考え、価値を提供できる営業のこと。多事業だからできる、業種をこえた課題解決を紹介します。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FCFBF8; --panel:#F5F2EA; --ink:#1B1A17; --sub:#7C7A72;
+  --line:#E4E0D5; --accent:#3E5E47; --accent-d:#2C4634; --gold:#B08A32;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:2;letter-spacing:.02em;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+.narrow{max-width:920px}
+.serif{font-family:"Noto Serif JP",serif}
+section{padding:clamp(84px,12vw,150px) 0}
+.label{font-size:.72rem;letter-spacing:.32em;font-weight:500;color:var(--sub);text-transform:uppercase;display:flex;align-items:center;gap:14px}
+.label::before{content:"";width:26px;height:1px;background:var(--gold)}
+.h-sec{font-family:"Noto Serif JP",serif;font-weight:600;font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.5;letter-spacing:.02em;margin-top:26px}
+.sub-txt{color:var(--sub);font-size:1rem;line-height:2.15;max-width:40em;margin-top:26px}
+.link{display:inline-flex;align-items:center;gap:12px;font-size:.9rem;font-weight:500;color:var(--ink);padding-bottom:5px;border-bottom:1px solid var(--ink);transition:.35s var(--ease)}
+.link:hover{gap:20px;color:var(--accent);border-color:var(--accent)}
+.link.on-dark{color:#fff;border-color:rgba(255,255,255,.5)}
+.link.on-dark:hover{color:#fff;border-color:#fff}
+.ph{position:relative;overflow:hidden;background:linear-gradient(135deg,#EEE8D8,#E3DAC6);border:1px solid var(--line)}
+.ph.dk{background:linear-gradient(135deg,#33503C,#26382B);border-color:rgba(255,255,255,.14)}
+.ph .scene{position:absolute;inset:0;opacity:.5}
+.ph .cam{position:absolute;top:50%;left:50%;transform:translate(-50%,-58%);width:36px;height:36px;color:#B6A984;opacity:.8}
+.ph.dk .cam{color:rgba(231,217,174,.7)}
+.ph .cap{position:absolute;bottom:14px;left:16px;font-size:.68rem;letter-spacing:.12em;color:#fff;background:rgba(20,32,24,.5);padding:4px 12px;border-radius:2px;z-index:3}
+.ph.dk .cap{color:rgba(255,255,255,.85);background:rgba(20,32,24,.45)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;transition:.7s var(--ease)}
+.ph:hover img{transform:scale(1.04)}
+.ph .cam{z-index:1}
+
+header{position:fixed;top:0;left:0;right:0;z-index:60;transition:.4s var(--ease)}
+header.solid{background:rgba(252,251,248,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:84px}
+.brand{display:flex;align-items:center;gap:13px;font-weight:700;font-size:1.15rem;letter-spacing:.08em}
+.brand .mk{width:34px;height:34px}
+.brand small{display:block;font-size:.56rem;letter-spacing:.24em;color:var(--sub);font-weight:500;margin-top:2px}
+.menu{display:flex;gap:40px;font-size:.86rem;font-weight:500;letter-spacing:.06em}
+.menu a{position:relative;color:var(--sub);transition:.3s}
+.menu a:hover{color:var(--ink)}
+.menu a.cur{color:var(--ink)}
+.menu a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--gold);transition:.3s var(--ease)}
+.menu a:hover::after,.menu a.cur::after{width:100%}
+
+/* hero */
+.hero{padding:190px 0 clamp(90px,12vw,150px);background:var(--accent-d);color:#fff;position:relative;overflow:hidden}
+.hero>.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(115deg,rgba(30,44,34,.94) 40%,rgba(30,44,34,.66) 100%)}
+.hero .wrap{position:relative;z-index:2}
+.hero .crumb{font-size:.76rem;letter-spacing:.1em;color:rgba(255,255,255,.55);margin-bottom:40px}
+.hero .crumb a:hover{color:#fff}
+.hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;position:relative;z-index:2}
+.hero .tag{font-size:.74rem;letter-spacing:.3em;color:var(--gold);font-weight:600;margin-bottom:30px}
+.hero h1{font-family:"Noto Serif JP",serif;font-weight:600;font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.4;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{margin-top:32px;color:rgba(255,255,255,.8);font-size:1.02rem;line-height:2.2;max-width:32em}
+.hero .cta{margin-top:46px;display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+.hero-art svg{width:100%;height:auto}
+
+/* definition */
+.def{background:var(--bg)}
+.def-box{margin-top:56px;padding:clamp(40px,6vw,72px);background:var(--panel);border:1px solid var(--line);position:relative}
+.def-box .q{font-size:.82rem;letter-spacing:.14em;color:var(--gold);font-weight:600;margin-bottom:26px}
+.def-box .a{font-family:"Noto Serif JP",serif;font-weight:600;font-size:clamp(1.4rem,3.2vw,2.3rem);line-height:1.75;letter-spacing:.02em}
+.def-box .a mark{background:linear-gradient(transparent 62%,rgba(176,138,50,.3) 62%);color:inherit;padding:0 3px}
+.def-box p{color:var(--sub);margin-top:34px;font-size:.98rem;line-height:2.2;max-width:44em}
+
+/* compare */
+.cmp{background:var(--panel)}
+.cmp-table{margin-top:60px;background:var(--bg);border:1px solid var(--line)}
+.cmp-row{display:grid;grid-template-columns:.9fr 1.05fr 1.05fr}
+.cmp-row>div{padding:26px 32px;border-bottom:1px solid var(--line)}
+.cmp-head>div{background:var(--bg);border-bottom:1px solid var(--line);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sub);font-weight:500}
+.cmp-head .new{color:var(--accent)}
+.cmp-row .lb{font-family:"Noto Serif JP",serif;font-weight:600;color:var(--ink);font-size:1rem;display:flex;align-items:center}
+.cmp-row .old{color:var(--sub);font-size:.94rem}
+.cmp-row .new{color:var(--ink);font-size:.96rem;background:rgba(62,94,71,.035)}
+.cmp-row:last-child>div{border-bottom:none}
+
+/* flow */
+.flow{background:var(--bg)}
+.flow-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:64px;border-top:1px solid var(--line)}
+.step{padding:44px 30px 40px 0;border-right:1px solid var(--line);position:relative}
+.step:last-child{border-right:none}
+.step:not(:first-child){padding-left:30px}
+.step .no{font-family:"Noto Serif JP",serif;font-size:.92rem;color:var(--gold);font-weight:600;letter-spacing:.1em}
+.step .ic{width:44px;height:44px;margin:26px 0 22px;color:var(--accent)}
+.step h3{font-family:"Noto Serif JP",serif;font-size:1.25rem;font-weight:600;margin-bottom:14px}
+.step p{font-size:.9rem;color:var(--sub);line-height:1.95}
+
+/* strength */
+.str{background:var(--panel)}
+.str-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,96px);align-items:center;margin-top:20px}
+.str ul{list-style:none;margin-top:40px;border-top:1px solid var(--line)}
+.str li{padding:32px 0;border-bottom:1px solid var(--line)}
+.str li h4{font-family:"Noto Serif JP",serif;font-size:1.15rem;font-weight:600;display:flex;align-items:baseline;gap:14px}
+.str li h4 span{font-size:.82rem;color:var(--gold);font-family:"Noto Serif JP",serif}
+.str li p{font-size:.93rem;color:var(--sub);margin-top:12px;line-height:2;padding-left:28px}
+.str-art{text-align:center}
+
+/* audience */
+.aud{background:var(--accent-d);color:#fff}
+.aud-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:64px;border-top:1px solid rgba(255,255,255,.16)}
+.aud-col{padding:52px 44px 44px 0}
+.aud-col:first-child{border-right:1px solid rgba(255,255,255,.16)}
+.aud-col:last-child{padding-left:44px}
+.aud-col .tag{font-size:.74rem;letter-spacing:.18em;color:var(--gold);font-weight:600;margin-bottom:24px}
+.aud-col h3{font-family:"Noto Serif JP",serif;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:600;line-height:1.6;margin-bottom:22px}
+.aud-col p{color:rgba(255,255,255,.8);font-size:.96rem;line-height:2.15}
+.aud-col .cta{margin-top:34px}
+
+/* cta */
+.cta-sec{background:var(--bg);text-align:center}
+.cta-sec h2{font-family:"Noto Serif JP",serif;font-weight:500;font-size:clamp(1.7rem,3.8vw,2.8rem);line-height:1.6}
+.cta-sec p{color:var(--sub);margin-top:26px}
+.cta-sec .cta{margin-top:44px;display:flex;gap:32px;justify-content:center;align-items:center;flex-wrap:wrap}
+
+footer{background:var(--bg);padding:80px 0 44px;border-top:1px solid var(--line)}
+.foot{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:50px}
+.foot .brand{margin-bottom:22px}
+.foot p{font-size:.84rem;color:var(--sub);line-height:2}
+.foot b{display:block;font-size:.74rem;letter-spacing:.16em;color:var(--ink);margin-bottom:20px;text-transform:uppercase;font-weight:500}
+.foot a{display:block;font-size:.86rem;color:var(--sub);padding:6px 0;transition:.3s}
+.foot a:hover{color:var(--accent)}
+.foot-b{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:60px;padding-top:26px;border-top:1px solid var(--line);font-size:.75rem;color:var(--sub);letter-spacing:.04em}
+
+.reveal{opacity:0;transform:translateY(30px);transition:1s var(--ease)}
+.reveal.on{opacity:1;transform:none}
+
+@media(max-width:860px){
+  .wrap{padding:0 24px}
+  .menu{display:none}
+  .hero{padding:150px 0 80px}
+  .hero-in{grid-template-columns:1fr;gap:44px}
+  .hero-art{max-width:340px;margin:0 auto}
+  .cmp-row{grid-template-columns:1fr}
+  .cmp-head{display:none}
+  .cmp-row>div{border-bottom:1px solid var(--line)}
+  .cmp-row .lb{background:var(--panel)}
+  .flow-grid{grid-template-columns:1fr;border-top:none}
+  .step{border-right:none;border-bottom:1px solid var(--line);padding:32px 0}
+  .step:not(:first-child){padding-left:0}
+  .str-in,.aud-grid,.foot{grid-template-columns:1fr;gap:0}
+  .str-in{gap:36px}
+  .aud-col{border-right:none!important;border-bottom:1px solid rgba(255,255,255,.16);padding:38px 0}
+  .aud-col:last-child{padding-left:0;border-bottom:none}
+}
+</style>
+</head>
+<body>
+
+<header id="hd">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <svg class="mk" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="#3E5E47" stroke-width="1.6"/><path d="M20 9v22M12 16h16M14 22l6-3 6 3" stroke="#3E5E47" stroke-width="1.6" stroke-linecap="round"/><circle cx="20" cy="13" r="2.6" fill="#B08A32"/></svg>
+      <div>かがし屋<small>KAGASIYA / 428 GROUP</small></div>
+    </a>
+    <nav class="menu">
+      <a href="index.html#business">事業</a>
+      <a href="index.html#numbers">数字</a>
+      <a href="gl-jinzai.html" class="cur">GL人材</a>
+      <a href="index.html#mvv">想い</a>
+      <a href="index.html#news">お知らせ</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="hero-photo" src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1920&q=80" alt="" onerror="if(this.dataset.s){this.style.display='none'}else{this.dataset.s=1;this.src='https://picsum.photos/seed/glhero/1920/1080'}">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">HOME</a> ／ GL人材とは</div>
+    <div class="hero-in">
+      <div>
+        <p class="tag">KAGASIYA GL人材</p>
+        <h1 class="serif">「モノを売る」から、<br><em>「課題を解決する」</em>へ。</h1>
+        <p>かがし屋の営業は、商品を届けるだけの人ではありません。お客様と同じ側に立ち、困りごとを一緒に整理し、解決策を考え、本当に役立つ価値を届ける。私たちはそんな営業のあり方を「GL人材」と呼んでいます。</p>
+        <div class="cta">
+          <a class="link on-dark" href="#flow">仕事の流れを見る</a>
+          <a class="link on-dark" href="#contact">相談・エントリー</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="ph dk" style="aspect-ratio:5/4">
+          <svg class="scene" viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice"><g stroke="rgba(231,217,174,.55)" stroke-width="2" fill="none"><circle cx="150" cy="150" r="26"/><path d="M114 214c0-20 16-36 36-36s36 16 36 36"/><circle cx="220" cy="150" r="26"/><path d="M184 214c0-20 16-36 36-36s36 16 36 36"/><rect x="270" y="112" width="60" height="76"/><path d="M282 134h36M282 152h36M296 168l8 8 14-16"/></g></svg>
+          <svg class="cam" viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="13" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M8 6l1.5-2h5L16 6" stroke="currentColor" stroke-width="1.5"/></svg>
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1100&q=80" alt="" loading="lazy" onerror="if(this.dataset.s){this.style.display='none'}else{this.dataset.s=1;this.src='https://picsum.photos/seed/glmeet/1100/880'}"><span class="cap">お客様との打ち合わせ風景</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEFINITION -->
+<section class="def">
+  <div class="wrap narrow">
+    <p class="label">What is GL人材</p>
+    <h2 class="h-sec">かがし屋が大切にしている、営業のあり方。</h2>
+    <div class="def-box">
+      <div class="q">Q. GL人材って、どんな人？</div>
+      <div class="a serif">お客様と一緒に<mark>課題を整理し</mark>、<mark>解決策を考え</mark>、<mark>価値を提供できる</mark>営業のこと。</div>
+      <p>売りたい商品から会話を始めるのではなく、「お客様は何に困っているのか」から始める。だから、時にはモノを売らない提案もします。目の前の売上より、お客様の成果と信頼を優先する——それが、かがし屋のGL人材です。</p>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section class="cmp">
+  <div class="wrap">
+    <p class="label">The difference</p>
+    <h2 class="h-sec">「ふつうの営業」と、どう違う？</h2>
+    <p class="sub-txt">視点が変わると、届けられる価値が変わります。</p>
+    <div class="cmp-table">
+      <div class="cmp-row cmp-head"><div class="lb">比べるポイント</div><div class="old">これまでの営業</div><div class="new">かがし屋のGL人材</div></div>
+      <div class="cmp-row"><div class="lb">出発点</div><div class="old">「この商品を売りたい」</div><div class="new">「お客様は何に困っている？」</div></div>
+      <div class="cmp-row"><div class="lb">お客様との関係</div><div class="old">売り手と買い手（向かい合う）</div><div class="new">課題に一緒に向き合う（同じ側に立つ）</div></div>
+      <div class="cmp-row"><div class="lb">提案の中身</div><div class="old">自社の取扱商品の範囲</div><div class="new">業種をこえた最適な組み合わせ</div></div>
+      <div class="cmp-row"><div class="lb">ゴール</div><div class="old">契約・受注</div><div class="new">お客様の成果と、続く信頼関係</div></div>
+      <div class="cmp-row"><div class="lb">評価されること</div><div class="old">売った金額</div><div class="new">解決した困りごとの大きさ</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section class="flow" id="flow">
+  <div class="wrap">
+    <p class="label">How we work</p>
+    <h2 class="h-sec">GL人材の、4つのステップ。</h2>
+    <p class="sub-txt">お客様の話をよく聴き、本質的な課題を見極め、最適な解決策を組み立てる。この繰り返しが、信頼を生みます。</p>
+    <div class="flow-grid">
+      <div class="step">
+        <div class="no">STEP 01</div>
+        <svg class="ic" viewBox="0 0 48 48" fill="none"><path d="M15 34c-5 0-9-4-9-9s4-9 9-9h3M33 14c5 0 9 4 9 9s-4 9-9 9h-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M18 24h4M26 24h4" stroke="#B08A32" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <h3>聴く</h3>
+        <p>お客様の現場に足を運び、困りごとや背景をとことん聴きます。</p>
+      </div>
+      <div class="step">
+        <div class="no">STEP 02</div>
+        <svg class="ic" viewBox="0 0 48 48" fill="none"><rect x="10" y="8" width="28" height="32" stroke="currentColor" stroke-width="1.8"/><path d="M16 18h16M16 25h16M16 32h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="34" cy="32" r="6" fill="#FCFBF8" stroke="#B08A32" stroke-width="1.8"/></svg>
+        <h3>整理する</h3>
+        <p>ばらばらの悩みを、「本当に解くべき課題」に整理し直します。</p>
+      </div>
+      <div class="step">
+        <div class="no">STEP 03</div>
+        <svg class="ic" viewBox="0 0 48 48" fill="none"><path d="M24 6a12 12 0 00-7 22v5h14v-5A12 12 0 0024 6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M19 38h10M21 42h6" stroke="#B08A32" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <h3>解決策を考える</h3>
+        <p>多事業や外部とも連携し、最適な打ち手を設計します。</p>
+      </div>
+      <div class="step">
+        <div class="no">STEP 04</div>
+        <svg class="ic" viewBox="0 0 48 48" fill="none"><rect x="8" y="18" width="32" height="22" stroke="currentColor" stroke-width="1.8"/><path d="M8 18l16 11 16-11" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M24 6v9M20 11l4-5 4 5" stroke="#B08A32" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>価値を届ける</h3>
+        <p>導入して終わりではなく、成果が出るまで伴走し続けます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRENGTH -->
+<section class="str">
+  <div class="wrap">
+    <p class="label">Why kagasiya</p>
+    <h2 class="h-sec">なぜ、かがし屋にできるのか。</h2>
+    <div class="str-in">
+      <ul>
+        <li><h4><span>01</span>「取扱商品」の壁がない</h4><p>OA機器・通信・オフィス環境・エネルギー・福祉まで自社で扱うから、一つの窓口で幅広い課題に応えられます。</p></li>
+        <li><h4><span>02</span>組み合わせの提案ができる</h4><p>「通信 × オフィス × 省エネ」のように、事業をまたいだ解決策を一社で設計。お客様の手間もコストも減らせます。</p></li>
+        <li><h4><span>03</span>75年の地域ネットワーク</h4><p>地元に根ざした信頼と人脈。困りごとを、地域ぐるみで解決に導きます。</p></li>
+      </ul>
+      <div class="str-art">
+        <svg viewBox="0 0 320 300" fill="none" aria-label="多事業がお客様の課題解決につながるイメージ">
+          <circle cx="160" cy="150" r="52" fill="#3E5E47"/>
+          <text x="160" y="145" text-anchor="middle" fill="#E7D9AE" font-size="13" font-weight="500" font-family="Noto Serif JP,serif">お客様の</text>
+          <text x="160" y="166" text-anchor="middle" fill="#fff" font-size="14" font-weight="600" font-family="Noto Serif JP,serif">課題解決</text>
+          <g stroke="#D8CBA0" stroke-width="1" opacity=".7"><path d="M160 98V64M232 116l24-16M232 184l24 16M160 202v34M88 184l-24 16M88 116l-24-16"/></g>
+          <g font-family="Noto Sans JP,sans-serif" font-size="11" font-weight="500" text-anchor="middle">
+            <g><circle cx="160" cy="46" r="28" fill="#FCFBF8" stroke="#B08A32" stroke-width="1.2"/><text x="160" y="50" fill="#3E5E47">通信</text></g>
+            <g><circle cx="270" cy="94" r="28" fill="#FCFBF8" stroke="#B08A32" stroke-width="1.2"/><text x="270" y="98" fill="#3E5E47">オフィス</text></g>
+            <g><circle cx="270" cy="206" r="28" fill="#FCFBF8" stroke="#B08A32" stroke-width="1.2"/><text x="270" y="210" fill="#3E5E47">ｴﾈﾙｷﾞｰ</text></g>
+            <g><circle cx="160" cy="254" r="28" fill="#FCFBF8" stroke="#B08A32" stroke-width="1.2"/><text x="160" y="258" fill="#3E5E47">くらし</text></g>
+            <g><circle cx="50" cy="206" r="28" fill="#FCFBF8" stroke="#B08A32" stroke-width="1.2"/><text x="50" y="210" fill="#3E5E47">福祉</text></g>
+            <g><circle cx="50" cy="94" r="28" fill="#FCFBF8" stroke="#B08A32" stroke-width="1.2"/><text x="50" y="98" fill="#3E5E47">文具</text></g>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIENCE -->
+<section class="aud">
+  <div class="wrap">
+    <p class="label" style="color:rgba(255,255,255,.6)">For you</p>
+    <h2 class="h-sec" style="color:#fff">GL人材が、あなたにできること。</h2>
+    <div class="aud-grid">
+      <div class="aud-col">
+        <div class="tag">お客様・取引先の方へ</div>
+        <h3>「相談できる会社」が、そばにあります。</h3>
+        <p>何を頼めばいいか分からない——そんな段階からご相談ください。課題の整理からご一緒します。売り込みではなく、御社の成果を第一に、業種をこえた最適な解決策をご提案します。</p>
+        <div class="cta"><a class="link on-dark" href="#contact">まず相談してみる</a></div>
+      </div>
+      <div class="aud-col">
+        <div class="tag">これから働く方へ</div>
+        <h3>「売る力」より「解決する力」が育つ。</h3>
+        <p>商品知識ゼロからでも大丈夫。お客様の話を聴き、課題を考え、チームで解決策をつくる——その過程で、どこでも通用する提案力が身につきます。地域に必要とされる営業を、一緒に目指しませんか。</p>
+        <div class="cta"><a class="link on-dark" href="#contact">採用情報を見る</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec" id="contact">
+  <div class="wrap">
+    <p class="label" style="justify-content:center">Contact</p>
+    <h2 class="serif">その困りごと、<br>かがし屋に話してみませんか。</h2>
+    <p>小さなことでも構いません。「何とかしたい」を、私たちが一緒に整理します。</p>
+    <div class="cta">
+      <a class="link" href="#">お問い合わせフォーム</a>
+      <a class="link" href="index.html">トップページへ戻る</a>
+    </div>
+    <p style="margin-top:34px;font-size:.85rem;color:var(--sub)">株式会社かがし屋　TEL 0943-75-2155（代）</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="mk" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" stroke="#3E5E47" stroke-width="1.6"/><path d="M20 9v22M12 16h16M14 22l6-3 6 3" stroke="#3E5E47" stroke-width="1.6" stroke-linecap="round"/><circle cx="20" cy="13" r="2.6" fill="#B08A32"/></svg>
+          <div>かがし屋<small>KAGASIYA / 428 GROUP</small></div>
+        </a>
+        <p>「かがしの心で、明日を見つめる」<br>福岡・大分を地盤に、地域の暮らしと仕事を支える428グループの中核企業です。</p>
+      </div>
+      <div>
+        <b>Business</b>
+        <a href="index.html#business">オフィス・法人サポート</a>
+        <a href="index.html#business">通信・モバイル</a>
+        <a href="index.html#business">くらし・食</a>
+        <a href="index.html#business">福祉・介護</a>
+        <a href="index.html#business">エネルギー・不動産</a>
+      </div>
+      <div>
+        <b>Company</b>
+        <a href="gl-jinzai.html">GL人材とは</a>
+        <a href="index.html#mvv">MVV・経営信条</a>
+        <a href="index.html#numbers">数字で見る</a>
+        <a href="index.html#news">お知らせ</a>
+        <a href="#contact">お問い合わせ</a>
+      </div>
+    </div>
+    <div class="foot-b">
+      <span>© KAGASIYA Co., Ltd.</span>
+      <span>プライバシーポリシー ／ サイトマップ</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const hd=document.getElementById('hd');
+addEventListener('scroll',()=>{hd.classList.toggle('solid',scrollY>60)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.def .wrap>*,.cmp .wrap>*,.cmp-row,.flow .wrap>*,.step,.str .wrap>*,.str li,.aud .wrap>*,.aud-col,.cta-sec .wrap>*').forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=(i%5*80)+'ms';io.observe(el)});
+</script>
+</body>
+</html>
